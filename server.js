@@ -6,11 +6,11 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 let student = [
-    { id: 1, name: 'DEAW', gpa: 3.5 },
-    { id: 2, name: 'ARM', gpa: 3.8 },
+    { id: 1, name: 'john', gpa: 3 },
+    { id: 2, name: 'josh', gpa: 2.8 },
     { id: 3, name: 'TAR', gpa: 3.2 },
-    { id: 4, name: 'TAWAN', gpa: 3.9 },
-    { id: 5, name: 'PARN', gpa: 4 }
+    { id: 4, name: 'Tarn', gpa: 3.9 },
+    { id: 5, name: 'Pat', gpa: 4 }
 ];
 
 app.get('/', (req, res) => {
